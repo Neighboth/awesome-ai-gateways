@@ -59,6 +59,7 @@ Core open-source and self-hostable projects providing proxying, token management
 | **[Higress](https://github.com/higress-group/higress)** | C++ / Go | - | ❌ | ✅ | ✅ | ✅ | Cloud-native, Envoy-based AI API gateway with Wasm extension support, load balancing, and MCP server hosting. |
 | **[Kong AI Gateway](https://github.com/Kong/kong)** | Lua / Go | - | ✅ | ✅ | ✅ | ✅ | Enterprise API gateway extended with AI plugins for multi-LLM routing, prompt transformations, and rate limiting. |
 | **[Portkey Gateway](https://github.com/Portkey-AI/gateway)** | TypeScript | - | ❌ | ✅ | ✅ | ✅ | Fast AI Gateway for routing to 250+ LLMs with 1 API, retries, and semantic caching. |
+| **[Kaeso](https://github.com/logicplanes/kaeso)** | Rust | - | ❌ | ✅ | ✅ | ✅ | MIT-licensed gateway with OpenAI- and Anthropic-compatible APIs, weighted routing, fallbacks and per-key spend limits. |
 | **[Aperture](https://github.com/fluxninja/aperture)** | Go | - | ❌ | ✅ | ✅ | ✅ | High-performance distributed rate limiting, caching, and concurrency control proxy for LLM workloads. |
 | **[VoidLLM](https://github.com/voidmind-io/voidllm)** | Go | - | ❌ | ✅ | ✅ | ✅ | Privacy-first, zero-knowledge LLM proxy with multi-provider routing, load balancing, and token quotas. |
 | **[9router](https://github.com/decolua/9router)** | TypeScript | - | ❌ | ✅ | ✅ | ✅ | Open-source unified AI API gateway and model router with key distribution. |
