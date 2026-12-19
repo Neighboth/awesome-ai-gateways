@@ -64,6 +64,7 @@ Core open-source and self-hostable projects providing proxying, token management
 | **[9router](https://github.com/decolua/9router)** | TypeScript | - | ❌ | ✅ | ✅ | ✅ | Open-source unified AI API gateway and model router with key distribution. |
 | **[LMRouter](https://github.com/LMRouter/lmrouter)** | Go | - | ❌ | ✅ | ✅ | ✅ | High-performance, lightweight LLM routing proxy focused on low-overhead execution. |
 | **[RouteLLM](https://github.com/lm-sys/RouteLLM)** | Python | - | ❌ | ✅ | ❌ | ✅ | Framework for serving and routing LLMs dynamically based on prompt complexity and cost optimization. |
+| **[SealedIn](https://github.com/sealedin/gateway)** | Go / Python | [Service](https://sealedin.ai/) | ✅ | ✅ | ❌ | ❌ | Intel TDX privacy gateway powering no-registration access to uncensored models and abliterated routes; ordered upstream failover before a response starts. Production confidentiality requires a TDX host. |
 
 ---
 
