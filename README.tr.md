@@ -64,6 +64,7 @@ Proxy, jeton (token) yönetimi, istek limitleme ve model yedekleme özellikleri 
 | **[9router](https://github.com/decolua/9router)** | TypeScript | - | ❌ | ✅ | ✅ | ✅ | Anahtar dağıtımı sunan açık kaynaklı birleşik AI API ağ geçidi ve model yönlendiricisi. |
 | **[LMRouter](https://github.com/LMRouter/lmrouter)** | Go | - | ❌ | ✅ | ✅ | ✅ | Düşük kaynak kullanımına odaklanmış yüksek performanslı, hafif LLM yönlendirme proxy'si. |
 | **[RouteLLM](https://github.com/lm-sys/RouteLLM)** | Python | - | ❌ | ✅ | ❌ | ✅ | İstem karmaşıklığına ve maliyet optimizasyonuna göre LLM'leri dinamik olarak sunan ve yönlendiren bir çatı. |
+| **[Portico](https://github.com/caoergou/portico)** | Go | [Demo](https://portico-demo-1jbz.onrender.com/) | ❌ | ✅ (ör. uygun HTTP 429 yanıtlarında) | ✅ | ✅ | Ekip üyeleri ve hizmet hesapları için ayrı anahtarlar, ortak harcama limitleri ve istek kimliğine göre maliyet kayıtları. |
 
 ---
 
